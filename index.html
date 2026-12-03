@@ -3493,7 +3493,8 @@
   if (!isTeacher) {
     const stageRef = ref(db, 'classroom_control/current_stage');
     onValue(stageRef, (snapshot) => {
-      const stage = snapshot.val() || 1;.forEach(n => {
+const stage = snapshot.val() || 1;
+[1, 2, 3, 4].forEach(n => {
         const el = document.getElementById(`stage-${n}-card`);
         if (el) {
           el.classList.toggle("locked", n > stage);
